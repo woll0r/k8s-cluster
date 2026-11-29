@@ -34,7 +34,7 @@ spec:
     configs:
       existingConfigMap: recyclarr-configmap
     env:
-      TZ: Europe/Brussels
+      - TZ: Europe/Brussels
     envFrom:
       - secretRef:
           name: recyclarr-secret
