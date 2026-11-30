@@ -38,7 +38,7 @@ spec:
         value: Europe/Brussels
     envFrom:
       - secretRef:
-          name: recyclarr-secret
+          name: recyclarr-secrets
     deploymentAnnotations:
       secret.reloader.stakater.com/auto: "true"
     serviceMonitor:
