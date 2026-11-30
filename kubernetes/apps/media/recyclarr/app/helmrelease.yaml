@@ -29,10 +29,10 @@ spec:
       repository: ghcr.io/recyclarr/recyclarr
       tag: 9.0.0@sha256:4973d11b18b5ef09fb226f4161eecb16434ff7e6b43c56d50fceb52fb22c66c7
     apiKey:
-      existingSecret: recyclarr-secret
+      existingSecret: recyclarr-secrets
       existingSecretKey: RECYCLARR_API_KEY
     configs:
-      existingConfigMap: recyclarr-configmap
+      existingConfigMap: recyclarr-config
     env:
       - name: TZ
         value: Europe/Brussels
