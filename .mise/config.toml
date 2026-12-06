@@ -25,7 +25,7 @@ TALOSCONFIG = "{{config_root}}/talos/talosconfig"
 "yq" = "4.54.3"
 "talosctl" = "1.14.7"
 "kubeconform" = "0.8.0"
-"k9s" = "0.51.0"
+"k9s" = "0.60.0"
 "github:postfinance/topf" = "0.6.2"
 "gum" = "2.0.2"
 
