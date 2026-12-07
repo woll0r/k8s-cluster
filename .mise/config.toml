@@ -40,6 +40,7 @@ shell = "bash -euo pipefail -c"
 [monorepo]
 # Make sure Mise.toml in subdirectories doesn't get ignored
 config_roots = ["*"]
+lockfile = false
 
 [settings]
 lockfile_platforms = ["linux-x64", "linux-arm64"]
