@@ -175,7 +175,7 @@
       ],
       groupName: 'Intel-Device-Plugins',
       matchDatasources: [
-        'helm',
+        'docker',
       ],
       group: {
         commitMessageTopic: '{{{groupName}}} group',
@@ -191,14 +191,15 @@
       ],
       groupName: 'Rook-Ceph',
       matchDatasources: [
-        'helm',
+        'docker',
       ],
       group: {
         commitMessageTopic: '{{{groupName}}} group',
       },
       separateMinorPatch: true,
       matchPackageNames: [
-        '/rook.ceph/',
+        '/rook-ceph/',
+        '/rook-ceph-cluster/'
       ],
     },
     {
