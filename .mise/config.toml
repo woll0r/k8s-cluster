@@ -26,7 +26,7 @@ TALOSCONFIG = "{{config_root}}/talos/talosconfig"
 "talosctl" = "1.15.0"
 "kubeconform" = "0.8.0"
 "k9s" = "0.60.0"
-"github:postfinance/topf" = "0.6.2"
+"github:postfinance/topf" = "v0.7.0"
 "gum" = "2.0.2"
 
 [tasks.log]

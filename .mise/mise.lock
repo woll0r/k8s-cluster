@@ -122,21 +122,21 @@ url_api = "https://api.github.com/repos/cli/cli/releases/assets/892606262"
 provenance = "github-attestations"
 
 [[tools."github:postfinance/topf"]]
-version = "0.6.2"
+version = "0.7.0"
 backend = "github:postfinance/topf"
-specifiers = ["0.6.2"]
+specifiers = ["v0.7.0"]
 
 [tools."github:postfinance/topf"."platforms.linux-arm64"]
-checksum = "sha256:8f528bd90fc3d173a0a10609dbc1a5001ae002f44fd75c214b5e760aff3f0514"
+checksum = "sha256:dd8bbbb0f695ac11c0e1573ef3d2cb0af23545782eef00dbae8ff29ee6ab2d04"
 checksum_source = "mise-versions"
-url = "https://github.com/postfinance/topf/releases/download/v0.6.2/topf_linux_arm64.tar.gz"
-url_api = "https://api.github.com/repos/postfinance/topf/releases/assets/668624296"
+url = "https://github.com/postfinance/topf/releases/download/v0.7.0/topf_linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/postfinance/topf/releases/assets/928749576"
 
 [tools."github:postfinance/topf"."platforms.linux-x64"]
-checksum = "sha256:793dc87c97a6545fd73db82c3558306644d9e6914010f2636d1470cf55272405"
+checksum = "sha256:ddfd8cced5c6298b1bbd2bfb26e41ead474fbec0b8ba1624515df2cff8326f7d"
 checksum_source = "mise-versions"
-url = "https://github.com/postfinance/topf/releases/download/v0.6.2/topf_linux_amd64.tar.gz"
-url_api = "https://api.github.com/repos/postfinance/topf/releases/assets/668624308"
+url = "https://github.com/postfinance/topf/releases/download/v0.7.0/topf_linux_amd64.tar.gz"
+url_api = "https://api.github.com/repos/postfinance/topf/releases/assets/928749579"
 
 [[tools.gum]]
 version = "2.0.2"
